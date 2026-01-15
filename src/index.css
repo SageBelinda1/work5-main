@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  body {
+    background: white;
+  }
+
+  nav, .print\:hidden, button:not(.print\:visible) {
+    display: none !important;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .print\:visible {
+    display: block !important;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+
+  tr {
+    page-break-inside: avoid;
+  }
+}
